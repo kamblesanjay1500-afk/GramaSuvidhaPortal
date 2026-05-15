@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "name": "Village Drinking Water Pipeline",
+    "nameKn": "ಗ್ರಾಮ ಕುಡಿಯುವ ನೀರಿನ ಪೈಪ್‌ಲೈನ್",
+    "location": "Hesaraghatta, Bengaluru Rural",
+    "locationKn": "ಹೆಸರಘಟ್ಟ, ಬೆಂಗಳೂರು ಗ್ರಾಮಾಂತರ",
+    "budget": "Rs. 42,00,000",
+    "status": "Ongoing",
+    "description": "Installation of a new drinking water pipeline network covering five habitations and two public schools.",
+    "descriptionKn": "ಐದು ವಸತಿ ಪ್ರದೇಶಗಳು ಮತ್ತು ಎರಡು ಸರ್ಕಾರಿ ಶಾಲೆಗಳನ್ನು ಒಳಗೊಂಡ ಹೊಸ ಕುಡಿಯುವ ನೀರಿನ ಪೈಪ್‌ಲೈನ್ ಜಾಲದ ಸ್ಥಾಪನೆ.",
+    "expectedCompletionDate": "2026-09-15",
+    "progressPercentage": 50,
+    "latitude": 13.1415,
+    "longitude": 77.4842
+  },
+  {
+    "id": 2,
+    "name": "Primary Health Centre Renovation",
+    "nameKn": "ಪ್ರಾಥಮಿಕ ಆರೋಗ್ಯ ಕೇಂದ್ರ ನವೀಕರಣ",
+    "location": "Koppa, Chikkamagaluru",
+    "locationKn": "ಕೊಪ್ಪ, ಚಿಕ್ಕಮಗಳೂರು",
+    "budget": "Rs. 28,50,000",
+    "status": "Completed",
+    "description": "Renovation of consultation rooms, medicine storage, waiting area, and basic diagnostic facilities.",
+    "descriptionKn": "ಸಲಹಾ ಕೊಠಡಿಗಳು, ಔಷಧ ಸಂಗ್ರಹಣೆ, ನಿರೀಕ್ಷಣಾ ಪ್ರದೇಶ ಮತ್ತು ಮೂಲಭೂತ ಪರೀಕ್ಷಾ ಸೌಲಭ್ಯಗಳ ನವೀಕರಣ.",
+    "expectedCompletionDate": "2026-02-28",
+    "progressPercentage": 100,
+    "latitude": 13.5298,
+    "longitude": 75.3533
+  },
+  {
+    "id": 3,
+    "name": "Rural Road Improvement",
+    "nameKn": "ಗ್ರಾಮೀಣ ರಸ್ತೆ ಸುಧಾರಣೆ",
+    "location": "Sirsi, Uttara Kannada",
+    "locationKn": "ಶಿರಸಿ, ಉತ್ತರ ಕನ್ನಡ",
+    "budget": "Rs. 76,00,000",
+    "status": "Ongoing",
+    "description": "Strengthening and resurfacing of the 4.2 km road connecting farms, bus stop, and market area.",
+    "descriptionKn": "ಕೃಷಿ ಪ್ರದೇಶ, ಬಸ್ ನಿಲ್ದಾಣ ಮತ್ತು ಮಾರುಕಟ್ಟೆಯನ್ನು ಸಂಪರ್ಕಿಸುವ 4.2 ಕಿ.ಮೀ ರಸ್ತೆಯ ಬಲಪಡಿಸುವಿಕೆ ಮತ್ತು ಮರುಪೂರೈಕೆ.",
+    "expectedCompletionDate": "2026-11-30",
+    "progressPercentage": 68,
+    "latitude": 14.6195,
+    "longitude": 74.8354
+  },
+  {
+    "id": 4,
+    "name": "Government School Smart Classroom",
+    "nameKn": "ಸರ್ಕಾರಿ ಶಾಲೆಯ ಸ್ಮಾರ್ಟ್ ತರಗತಿ",
+    "location": "Devadurga, Raichur",
+    "locationKn": "ದೇವದುರ್ಗ, ರಾಯಚೂರು",
+    "budget": "Rs. 18,75,000",
+    "status": "Ongoing",
+    "description": "Creation of two digital classrooms with solar backup, projectors, learning tablets, and teacher training.",
+    "descriptionKn": "ಸೌರ ಬ್ಯಾಕಪ್, ಪ್ರೊಜೆಕ್ಟರ್‌ಗಳು, ಕಲಿಕಾ ಟ್ಯಾಬ್ಲೆಟ್‌ಗಳು ಮತ್ತು ಶಿಕ್ಷಕರ ತರಬೇತಿಯೊಂದಿಗೆ ಎರಡು ಡಿಜಿಟಲ್ ತರಗತಿಗಳ ನಿರ್ಮಾಣ.",
+    "expectedCompletionDate": "2026-08-10",
+    "progressPercentage": 35,
+    "latitude": 16.4258,
+    "longitude": 76.9248
+  }
+]

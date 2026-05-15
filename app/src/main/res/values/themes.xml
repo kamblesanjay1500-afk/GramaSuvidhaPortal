@@ -1,0 +1,9 @@
+<resources>
+    <style name="Theme.GramaSuvidha" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/seed_green</item>
+        <item name="colorPrimaryVariant">@color/earth</item>
+        <item name="colorSecondary">@color/sky</item>
+        <item name="android:windowBackground">@color/surface</item>
+        <item name="android:fontFamily">sans</item>
+    </style>
+</resources>
